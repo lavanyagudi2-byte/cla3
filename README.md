@@ -1,4 +1,6 @@
 # Image Blurring using Average Filters
+## Input output image
+https://github.com/lavanyagudi2-byte/cla3/blob/0d28fede804c4aa1c9f75c3213380ed9b224888f/input_image.jpg
 
 ## Aim
 To demonstrate the effect of image blurring using different sized averaging filters.
